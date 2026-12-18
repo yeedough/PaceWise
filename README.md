@@ -3,7 +3,7 @@
   <h1>Pacewise</h1>
   <p><strong>A Windows companion for Umamusume: Pretty Derby · Global English</strong></p>
   <p>Build a support deck from cards you own, compare legacy pairs, and decide what to train next.</p>
-  <p><a href="#get-started">Get started</a> &nbsp;·&nbsp; <a href="QUICKSTART.txt">Player guide</a> &nbsp;·&nbsp; <a href="docs/DEVELOPMENT.md">How it works</a></p>
+  <p><a href="QUICKSTART.md">Quick start</a> &nbsp;·&nbsp; <a href="#get-started">Build for Windows</a> &nbsp;·&nbsp; <a href="docs/DEVELOPMENT.md">How it works</a></p>
 </div>
 
 ![The Career desk compares Oguri Cap’s current stats with her targets and recommends Wit training.](docs/images/career.png)
