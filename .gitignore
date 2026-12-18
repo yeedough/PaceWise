@@ -1,0 +1,7 @@
+/build/
+/dist/
+/Pacewise/
+/Pacewise-Windows-x64.zip
+*.user
+*.log
+

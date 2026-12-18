@@ -1,0 +1,127 @@
+PACEWISE   /   WINDOWS x64 PREVIEW
+Umamusume Global • English • Offline career companion
+
+Open Pacewise.exe from its extracted folder. Keep the ui folder, licenses and
+three DLLs next to it. Windows needs the Microsoft Edge WebView2 Runtime.
+English Windows OCR is used for screenshot text.
+
+FIRST RUN
+Explore the sample Oguri Cap run, then click Start my career before entering
+your real inventory. Starting replaces all sample entries. You can begin
+mid-career. Select the current date, trainee, distance, style and scenario.
+Edit the stat targets to suit your race.
+
+THE SHORTEST WORKFLOW
+1. Use Win+Shift+S to copy just the relevant part of the game.
+2. Focus Pacewise and press Ctrl+V. Choose the scan type. Drag a tighter
+   rectangle if needed, then use Read image. Check each result before Apply.
+3. Fields marked "previous" keep your saved values. Update these if needed.
+   Ask a question or compare two training options. Press Ctrl+S to save.
+4. The arrow beside the date saves the current checkpoint and advances
+   one half-month. Edit the date directly to jump. Refresh your current
+   values, fragments and skills. Old training options clear on a new turn.
+5. Choose Compact view to pin a smaller window at the right of the desktop.
+   Use the matching button near the pin to expand it again.
+6. Run history charts changes after saves on two different dates. Reuse
+   setup starts a fresh attempt with the same deck, goals and legacies.
+   To return to an archived career, choose Resume.
+
+TRY ASKING
+  Should I buy Mile Straightaways?
+  Speed or Wit?
+  Am I on track?
+  How is Ramonu?
+  What changed since my last save?
+
+SUPPORT LIBRARY
+Open Support library under Workspace to manage your owned cards. All cards
+shows the full catalog. Missing shows the supports you have yet to add.
+Use Ctrl+F to search by character, card title, skill or ID. Combine type, rarity, LB and
+status filters. Pick a sort field, then click Ascending or Descending
+to reverse the order. Reset returns to the unfiltered Owned list.
+
+Use + and - beside the level or type a value and press Enter. Max sets the
+level to its current cap. Click a diamond to set the LB count or use + and -.
+Lowering LB also reduces levels above the new cap. Raising LB leaves the
+level unchanged. Click the card name or pencil for its effects and details.
+Edits save automatically and update matching owned cards in the current plan.
+Guest cards, archived runs and saved checkpoints keep their own levels.
+
+SCANNING CARDS
+Choose the Cards scan type. Crop a single even row or grid of cards.
+Set columns and rows, up to 24 cards per crop. Square icons and taller
+portrait cards have separate matchers. Check every variant, level and LB.
+For portrait cards, keep the entire bottom strip visible. Review shows
+the original diamonds and level beside each result. A question mark means
+the scanner could not read a value. Highlighted fields need review.
+Scans from Support library default to Auto, Columns 5 and Rows 4, with
+Collection as the destination even for a six-card crop. Applying the scan
+updates matching cards in your collection. It leaves other entries alone.
+For six cards, Deck puts the final slot in Guest. Use Collection for a
+roster. Scan again for additional rows. Skip uncertain cards if needed.
+Max unread levels assumes 4 LB where the diamonds are unknown. Only use it
+if those cards are fully leveled. Check the preview before applying.
+
+SUPPORT DECK
+Add at least five distinct eligible supports, then one possible guest or
+choose Explore maxed guests. Compare decks or test a single swap.
+Choose Keep under a card to fix it in every comparison. Click Kept to
+release it. This works for the guest too. Use Edit plan to prioritize a
+stat, then compare potential gold skill sources before making a change.
+Maxed guests are hypothetical. Changing a plan cannot change the game.
+
+LEGACIES
+
+Selected legacies shows your active pair. Use Choose on either slot or
+Use pair on a recommendation. Edit plan changes the trainee, race and
+targets used to rank every saved pair. Ranking details shows alternatives.
+Starting inheritance and the two editable branches appear above the library.
+
+Choose a name and outfit for each family member for accurate base affinity.
+Race sparks count as wins. Under G1 wins for affinity in the scan editor,
+tick other wins for each Veteran. Only known wins count, so the actual
+affinity may be higher. Unknown parents make recommendations provisional.
+The score weighs stat targets, starting grades, relevant pink stars, gray
+skill hints and affinity. It cannot predict which sparks will activate.
+
+1. Choose Legacies > Add parent. The family label is optional. Search the
+   Veteran field by name, outfit, or both. Click a result or use arrows
+   and Enter to select its portrait. You can also keep a custom name.
+2. Paste the Veteran's spark list with Ctrl+V and click Read image. Keep the
+   colored bars and stars fully visible. Check every label and star count.
+3. For a longer list, scroll in game. Paste the next screenshot into the
+   same dialog or choose Add screenshot, then click Read image again.
+   Overlap by one complete row. Repeated green and white names on the same
+   Veteran keep their first star count. Correct mistakes before saving.
+4. Switch to Grandparent 1 and Grandparent 2. Repeat for each, then choose
+   Save family. Closing without saving drops the draft. The pencil reopens
+   a saved family for more pages or corrections.
+5. Save another family and choose Compare for A or B to keep the opposite
+   side fixed. Rank by a starting stat or open Compare individual sparks.
+   Choose Use as A or B to copy that family into your current career.
+   Later library edits do not change a loaded copy until you load it again.
+
+Open Gray sparks for possible inspiration rewards. Most matching gray hints
+ranks saved families by distinct unlearned skill hints matching the race
+plan. Unknown conditions are excluded. This is not an activation forecast.
+
+Scan on an active branch edits that branch directly after review. The older
+two-column Inspiration overview can also fill a parent and grandparents.
+Its extra text goes to Notes. Use the individual list for structured green
+and white sparks. Verify in-game eligibility and affinity separately.
+
+SKILLS
+Set race conditions, including slopes and bracket if known. Paste the shop
+list with full rows, prices and discounts. Click a skill name in the review
+to correct it. Confirm normal versus double-circle skills and the total price
+still owed, including lower tiers. Add learned skills and a reserve.
+Mark learned updates the local SP balance. If you already refreshed SP from
+the game, use Log skill instead. Check the early and mid-race trigger counts.
+
+PRIVACY AND LIMITS
+Pacewise reads user-selected images locally. It does not connect to the
+game or control gameplay. All recommendations are rule-based estimates.
+It cannot predict random events or guarantee an outcome. The Global
+snapshot is from December 14, 2026. Detailed scenario advice currently
+focuses on Grandmasters. Confirm game data and conditions in the client.
+Settings > Export backup saves a JSON copy. Restoring replaces local data.
